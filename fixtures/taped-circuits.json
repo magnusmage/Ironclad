@@ -1,0 +1,94 @@
+{
+  "chainId": 196,
+  "rpc": "http://127.0.0.1:8545",
+  "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+  "transistors": "0x20eb13c8b176254a76576bd0280c4221c7864ee6",
+  "operator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "createdBlock": "77599056",
+  "records": [
+    {
+      "programmeId": "aurora-rewards",
+      "versionLabel": "v1",
+      "effectiveFrom": "2024-01-01",
+      "circuitId": "1",
+      "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+      "gateCount": 150,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1050,
+      "publishedBlock": "77599058"
+    },
+    {
+      "programmeId": "aurora-rewards",
+      "versionLabel": "v2",
+      "effectiveFrom": "2025-06-01",
+      "circuitId": "2",
+      "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+      "gateCount": 165,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1155,
+      "publishedBlock": "77599059"
+    },
+    {
+      "programmeId": "aurora-rewards",
+      "versionLabel": "v3",
+      "effectiveFrom": "2026-10-01",
+      "circuitId": "3",
+      "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+      "gateCount": 163,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1141,
+      "publishedBlock": "77599060"
+    },
+    {
+      "programmeId": "harbor-points",
+      "versionLabel": "v1",
+      "effectiveFrom": "2025-03-01",
+      "circuitId": "4",
+      "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+      "gateCount": 178,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1246,
+      "publishedBlock": "77599061"
+    },
+    {
+      "programmeId": "harbor-points",
+      "versionLabel": "v2",
+      "effectiveFrom": "2026-02-01",
+      "circuitId": "5",
+      "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+      "gateCount": 172,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1204,
+      "publishedBlock": "77599062"
+    },
+    {
+      "programmeId": "illustration-stars",
+      "versionLabel": "v1",
+      "effectiveFrom": "2024-01-01",
+      "circuitId": "6",
+      "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+      "gateCount": 178,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1246,
+      "publishedBlock": "77599063"
+    },
+    {
+      "programmeId": "illustration-stars",
+      "versionLabel": "v2",
+      "effectiveFrom": "2025-05-01",
+      "circuitId": "7",
+      "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+      "gateCount": 181,
+      "nIn": 16,
+      "nOut": 6,
+      "netlistBytes": 1267,
+      "publishedBlock": "77599064"
+    }
+  ]
+}

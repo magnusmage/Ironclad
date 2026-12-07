@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.development
+*.log
+
+# foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/.git/
+
+# tooling
+.DS_Store
+
+# operator key for automated mainnet deploy — NEVER commit
+deployments/.operator-key
+deployments/ironclad-mainnet.json
+deployments/tapeout-manifest.json
+deployments/blif/

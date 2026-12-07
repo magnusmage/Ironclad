@@ -1,0 +1,259 @@
+{
+  "_comment": "TapeOut protocol contract map on X Layer mainnet, verified live. These are EXTERNAL protocol addresses, not Ironclad's own. Ironclad's processor/registry/circuits go under `ironclad` once deployed. Contracts are upgradeable and test-phase; re-read fees before spending (scripts/preflight-fees.ts).",
+  "chainId": 196,
+  "network": "X Layer mainnet",
+  "rpc": "https://rpc.xlayer.tech",
+  "gasToken": "OKB",
+  "gasPriceGweiObserved": 0.02,
+  "verifiedAtBlock": 76820703,
+  "verifiedOn": "2026-11-25",
+  "derivation": "ERC-1967 impl slots + eth_getCode selector parse + openchain.xyz resolution + eth_call. See docs/TAPEOUT_INTERFACE.md and scripts/find-opener.py.",
+  "tapeout": {
+    "factory": {
+      "role": "processor factory",
+      "proxy": "0x1f09DAeFA827f02CBb40967cc91b259763760761",
+      "impl": "0x336e9f0f4c3fee7c8c803377e4dea00293f4ae2a",
+      "proxyKind": "erc1967",
+      "fns": {
+        "createCPU(string,string,string,uint256,uint256)": "0x47f9b5fd",
+        "isCPU(address)": "0x5f5a364f",
+        "deployFee()": "0xeb2a5d2c",
+        "protocolFee()": "0xb0e21e8a",
+        "circuitBeacon()": "0xddcb22fa",
+        "transistorBeacon()": "0xb3746a25"
+      },
+      "fees": {
+        "deployFee": {
+          "wei": "10000000",
+          "okb": 1e-11
+        },
+        "protocolFee": {
+          "wei": "1000000",
+          "okb": 1e-12
+        },
+        "MAX_DEPLOY_FEE": {
+          "wei": "10000000000"
+        },
+        "MAX_MINT_PRICE": {
+          "wei": "1000000000000"
+        },
+        "MAX_PROTOCOL_FEE": {
+          "wei": "1000000000"
+        }
+      }
+    },
+    "processor": {
+      "role": "circuit host (example: OrderGuard)",
+      "proxy": "0x57F319CF056F72F48cF1dbb670F2A3DB007Aa355",
+      "impl": "0x977f217887e085d298cb3819cdad5a0ee35f29b2",
+      "proxyKind": "beacon",
+      "note": "processor and circuits share this implementation; == deweb.circuitImplementation",
+      "fns": {
+        "eval(uint256,bytes)": "0x934d06ea",
+        "step(uint256,bytes,bytes)": "0xe8281a1a",
+        "netlist(uint256)": "0x3fc4be56",
+        "circuitInfo(uint256)": "0x084d60f1",
+        "tapeout(bytes,uint32,uint32)": "0x7bd3ac1d",
+        "TAPEOUT_FEE()": "0xadfb2b69",
+        "transistorsContract()": "0x36e07b61"
+      },
+      "fees": {
+        "TAPEOUT_FEE": {
+          "wei": "1300000000000000",
+          "okb": 0.0013
+        }
+      }
+    },
+    "transistors": {
+      "role": "ERC-1155 transistors for the example processor",
+      "proxy": "0x8e71fc45ff47e5a7ba1ad2960793ebadd2739d9e",
+      "impl": "0x265bf10fab9ddec0ee0a649c6b9db845f1b9a06b",
+      "proxyKind": "beacon",
+      "note": "processor-specific; for your own processor read processor.transistorsContract()",
+      "fns": {
+        "mint(uint256,uint256)": "0x1b2ef1ca",
+        "burnFrom(address,uint256,uint256)": "0x124d91e5",
+        "NAND()": "0x3bcce6c9",
+        "LATCH()": "0x15f47f4f",
+        "mintPrice()": "0x6817c76c",
+        "protocolFee()": "0xb0e21e8a"
+      },
+      "fees": {
+        "mintPrice": {
+          "wei": "100000000000000",
+          "okb": 0.0001,
+          "note": "creator-set; 0 on your own processor"
+        },
+        "protocolFee": {
+          "wei": "660000000000000",
+          "okb": 0.00066,
+          "charged": "flat per mint CALL (VERIFIED: mint requires value == mintPrice*amount + protocolFee; see scripts/mintfee.py)"
+        }
+      }
+    },
+    "circuitBeacon": {
+      "address": "0xf70d1ed4f62cf3780157b0b421b7e2f45bd0991c",
+      "implementation": "0x977f217887e085d298cb3819cdad5a0ee35f29b2"
+    },
+    "transistorBeacon": {
+      "address": "0x1059ad62cabb6a6925bb65aa617300556c60a51b",
+      "implementation": "0x265bf10fab9ddec0ee0a649c6b9db845f1b9a06b"
+    },
+    "dewebHub": {
+      "role": "DeWEB hub",
+      "proxy": "0xe61A9C7213a6Aa616C246a2B569e555B417b25ee",
+      "impl": "0xf6b86f44bd039bacc8d3670971d556202d579261",
+      "proxyKind": "erc1967",
+      "fns": {
+        "registry()": "0x7b103999",
+        "payments()": "0xa6d23e10",
+        "accountImplementation()": "0x11464fbe",
+        "circuitImplementation()": "0x14f96a60",
+        "circuitBeacon()": "0xddcb22fa",
+        "MAX_PAGE()": "0x69fc09b9",
+        "MAX_PAYLOAD()": "0xcfdd2b73"
+      },
+      "constants": {
+        "MAX_PAGE": 200,
+        "MAX_PAYLOAD": 16000
+      }
+    },
+    "dewebPayments": {
+      "role": "DeWEB payments",
+      "address": "0x13b8afa4fd1b29b09d23a57a75ba8d3078d44858",
+      "fns": {
+        "opener()": "0x8b508494"
+      }
+    },
+    "dewebOpener": {
+      "role": "DeWEB container opener",
+      "address": "0x536add8f30f03b69f6fbf29d425a816a0dc50106",
+      "fns": {
+        "FEE()": "0xc57981b5",
+        "open(address,uint256)": "0x0a0e5c9d",
+        "isDeployed(address,uint256)": "0xf13906b8",
+        "treasury()": "0x61d027b3",
+        "accountOf(address,uint256)": "0x0c1905e5",
+        "SALT()": "0xba9a91a5"
+      },
+      "fees": {
+        "FEE": {
+          "wei": "80000000000000000",
+          "okb": 0.08,
+          "note": "DeWEB container open cost"
+        }
+      }
+    },
+    "erc6551Registry": {
+      "role": "canonical ERC-6551 registry (external standard)",
+      "address": "0x000000006551c19487814612e58fe06813775758"
+    },
+    "accountImplementation": {
+      "role": "ERC-6551 token-bound account implementation",
+      "address": "0xac4f791353ee9f06e2c50ae4c34680d28ea52a57"
+    }
+  },
+  "ironclad": {
+    "_comment": "Ironclad LIVE on X Layer mainnet. Circuits were taped out through the TapeOut app (tapeout.net) — a fresh processor's Proof-of-Design transistors can't be minted from a plain wallet — so the app RE-SYNTHESISED each netlist (on-chain gate counts differ from our compiler's). Each is anchored SEMANTICALLY: it decides all 65,536 inputs exactly as its spec (scripts/verify-taped.ts; also checked at publish). netlistHash is the keccak256 of the ACTUAL on-chain netlist, recorded in the registry.",
+    "network": "X Layer mainnet",
+    "chainId": 196,
+    "operator": "0x9A020cFcA5F5CFcE8FE48E92c55eB14C07A6495d",
+    "processor": "0x25A738fD83925b2EA0D0bE92E9275f6043293Acf",
+    "transistors": "0x1D8C8b4CBF183F5100641E18005433a956daD521",
+    "termsRegistry": "0xF422c70d81014fdD627D73EBBdD010318B92A5B9",
+    "anchoredVia": "semantic (app re-synthesised; full-input equivalence to spec)",
+    "programmes": [
+      { "id": "aurora-rewards", "programmeId": "1", "versions": 3 },
+      { "id": "harbor-points", "programmeId": "2", "versions": 2 },
+      { "id": "illustration-stars", "programmeId": "3", "versions": 2 }
+    ],
+    "circuits": [
+      { "programmeId": "aurora-rewards", "version": "v1", "circuitId": "1", "netlistHash": "0xb26570d6e135714c0b1346044f5aa5e434838f65a85e865be8135de98689e5ac", "gateCount": 762 },
+      { "programmeId": "aurora-rewards", "version": "v2", "circuitId": "2", "netlistHash": "0xa9dc7c509d8b72d9bc7d26df66021ba7026940f8f485a35466e80612f8cf0ff4", "gateCount": 837 },
+      { "programmeId": "aurora-rewards", "version": "v3", "circuitId": "3", "netlistHash": "0xaf2accf3a38ad4150be7267b007d707fa77c03e2521fae07bf17e7bd28e6dc6d", "gateCount": 827 },
+      { "programmeId": "harbor-points", "version": "v1", "circuitId": "4", "netlistHash": "0x5df77394c89d0dca5b83786e2b8838cf40d7170c474c2a7d441ff8126e193b6d", "gateCount": 902 },
+      { "programmeId": "harbor-points", "version": "v2", "circuitId": "5", "netlistHash": "0xab449ccf38d9e8e3b8e29bb8fb8ca2aeb3afb26b078b2dc3ef7689cd645e6cfd", "gateCount": 872 },
+      { "programmeId": "illustration-stars", "version": "v1", "circuitId": "6", "netlistHash": "0x142fe18f36a425fefbd6696f57f064cbde56e6b40013b685824882796ce0c712", "gateCount": 902 },
+      { "programmeId": "illustration-stars", "version": "v2", "circuitId": "7", "netlistHash": "0xf35a2704f85d00736ac2e73173342c274faaf847132f6fbb944cca0ceb59c911", "gateCount": 917 }
+    ]
+  },
+  "ironcladFork": {
+    "_comment": "Ironclad processor + circuits on a local anvil mainnet fork (reproducible via scripts/fork-deploy.ts). Mainnet addresses go under `ironclad` after the real deploy.",
+    "chainId": 196,
+    "rpc": "http://127.0.0.1:8545",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "transistors": "0x20eb13c8b176254a76576bd0280c4221c7864ee6",
+    "operator": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "createdBlock": "77599056",
+    "circuits": [
+      {
+        "programmeId": "aurora-rewards",
+        "version": "v1",
+        "circuitId": "1",
+        "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+        "gateCount": 150
+      },
+      {
+        "programmeId": "aurora-rewards",
+        "version": "v2",
+        "circuitId": "2",
+        "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+        "gateCount": 165
+      },
+      {
+        "programmeId": "aurora-rewards",
+        "version": "v3",
+        "circuitId": "3",
+        "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+        "gateCount": 163
+      },
+      {
+        "programmeId": "harbor-points",
+        "version": "v1",
+        "circuitId": "4",
+        "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+        "gateCount": 178
+      },
+      {
+        "programmeId": "harbor-points",
+        "version": "v2",
+        "circuitId": "5",
+        "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+        "gateCount": 172
+      },
+      {
+        "programmeId": "illustration-stars",
+        "version": "v1",
+        "circuitId": "6",
+        "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+        "gateCount": 178
+      },
+      {
+        "programmeId": "illustration-stars",
+        "version": "v2",
+        "circuitId": "7",
+        "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+        "gateCount": 181
+      }
+    ],
+    "registry": "0x46b142dd1e924fab83ecc3c08e4d46e82f005e0e",
+    "registryDeployedBlock": "77599065",
+    "programmes": [
+      {
+        "id": "aurora-rewards",
+        "programmeId": "1",
+        "versions": 3
+      },
+      {
+        "id": "harbor-points",
+        "programmeId": "2",
+        "versions": 2
+      },
+      {
+        "id": "illustration-stars",
+        "programmeId": "3",
+        "versions": 2
+      }
+    ]
+  }
+}

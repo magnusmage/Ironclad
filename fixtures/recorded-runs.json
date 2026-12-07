@@ -1,0 +1,926 @@
+[
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 0,
+    "circuitId": "1",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.002Z",
+    "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 0,
+    "circuitId": "1",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x11",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.009Z",
+    "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Silver",
+      "expired": false,
+      "clauseCode": "C2"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 0,
+    "circuitId": "1",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.013Z",
+    "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 0,
+    "circuitId": "1",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.017Z",
+    "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 0,
+    "circuitId": "1",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.021Z",
+    "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 0,
+    "circuitId": "1",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.024Z",
+    "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 1,
+    "circuitId": "2",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.028Z",
+    "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 1,
+    "circuitId": "2",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x11",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.031Z",
+    "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Silver",
+      "expired": false,
+      "clauseCode": "C2"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 1,
+    "circuitId": "2",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.035Z",
+    "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 1,
+    "circuitId": "2",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x2c",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.039Z",
+    "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C5"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 1,
+    "circuitId": "2",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.042Z",
+    "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 1,
+    "circuitId": "2",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.046Z",
+    "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 2,
+    "circuitId": "3",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.050Z",
+    "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 2,
+    "circuitId": "3",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x11",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.054Z",
+    "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Silver",
+      "expired": false,
+      "clauseCode": "C2"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 2,
+    "circuitId": "3",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.057Z",
+    "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 2,
+    "circuitId": "3",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x34",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.061Z",
+    "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C6"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 2,
+    "circuitId": "3",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.065Z",
+    "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "aurora-rewards",
+    "versionIndex": 2,
+    "circuitId": "3",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x34",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.069Z",
+    "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C6"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 0,
+    "circuitId": "4",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.073Z",
+    "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 0,
+    "circuitId": "4",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x11",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.076Z",
+    "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Silver",
+      "expired": false,
+      "clauseCode": "C2"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 0,
+    "circuitId": "4",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.080Z",
+    "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 0,
+    "circuitId": "4",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x24",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.083Z",
+    "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C4"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 0,
+    "circuitId": "4",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.087Z",
+    "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 0,
+    "circuitId": "4",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x24",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.090Z",
+    "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C4"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 1,
+    "circuitId": "5",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.094Z",
+    "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 1,
+    "circuitId": "5",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.097Z",
+    "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 1,
+    "circuitId": "5",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.100Z",
+    "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 1,
+    "circuitId": "5",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x24",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.104Z",
+    "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C4"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 1,
+    "circuitId": "5",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.107Z",
+    "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "harbor-points",
+    "versionIndex": 1,
+    "circuitId": "5",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x24",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.111Z",
+    "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Bronze",
+      "expired": true,
+      "clauseCode": "C4"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 0,
+    "circuitId": "6",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.114Z",
+    "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 0,
+    "circuitId": "6",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.118Z",
+    "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 0,
+    "circuitId": "6",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.121Z",
+    "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 0,
+    "circuitId": "6",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x24",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.125Z",
+    "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": true,
+      "clauseCode": "C4"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 0,
+    "circuitId": "6",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.128Z",
+    "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 0,
+    "circuitId": "6",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x24",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.132Z",
+    "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": true,
+      "clauseCode": "C4"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 1,
+    "circuitId": "7",
+    "scenario": "Gold, active",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 7,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa49d",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.137Z",
+    "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 1,
+    "circuitId": "7",
+    "scenario": "Silver, active",
+    "inputs": {
+      "points": 1500,
+      "monthsSinceActivity": 3,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0x968c",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.141Z",
+    "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 1,
+    "circuitId": "7",
+    "scenario": "Bronze",
+    "inputs": {
+      "points": 300,
+      "monthsSinceActivity": 1,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x1e04",
+    "outputHex": "0x18",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.144Z",
+    "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": false,
+      "clauseCode": "C3"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 1,
+    "circuitId": "7",
+    "scenario": "Inactive, no purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0xa471",
+    "outputHex": "0x2c",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.148Z",
+    "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": true,
+      "clauseCode": "C5"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 1,
+    "circuitId": "7",
+    "scenario": "Inactive, retained by purchase",
+    "inputs": {
+      "points": 4200,
+      "monthsSinceActivity": 28,
+      "qualifyingPurchase": true
+    },
+    "inputHex": "0xa4f1",
+    "outputHex": "0x0a",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.151Z",
+    "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Gold",
+      "expired": false,
+      "clauseCode": "C1"
+    }
+  },
+  {
+    "programmeId": "illustration-stars",
+    "versionIndex": 1,
+    "circuitId": "7",
+    "scenario": "High balance, lapsed window",
+    "inputs": {
+      "points": 9000,
+      "monthsSinceActivity": 12,
+      "qualifyingPurchase": false
+    },
+    "inputHex": "0x8433",
+    "outputHex": "0x2c",
+    "blockNumber": "77599075",
+    "timestamp": "2026-12-04T08:07:37.154Z",
+    "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "standing": {
+      "tier": "Member",
+      "expired": true,
+      "clauseCode": "C5"
+    }
+  }
+]

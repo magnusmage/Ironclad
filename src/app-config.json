@@ -1,0 +1,13 @@
+{
+  "chainId": 196,
+  "rpcUrls": [
+    "https://rpc.xlayer.tech",
+    "https://xlayerrpc.okx.com"
+  ],
+  "factory": "0x1f09DAeFA827f02CBb40967cc91b259763760761",
+  "registry": "0xF422c70d81014fdD627D73EBBdD010318B92A5B9",
+  "processor": "0x25A738fD83925b2EA0D0bE92E9275f6043293Acf",
+  "processorImplBaseline": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+  "tapeNameArea": 2,
+  "label": "X Layer mainnet (live)"
+}

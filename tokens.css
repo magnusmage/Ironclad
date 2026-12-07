@@ -1,0 +1,376 @@
+/* ============================================================
+   Ironclad — design tokens
+   v0.4 · 2026-11-24
+   Copy to src/styles/tokens.css. Import once, before any component CSS.
+
+   Rules:
+   - Every colour in the app comes from a variable here. No inline hex.
+   - Status UI uses the semantic tokens only, never the brand ramps.
+   - Dark mode redefines the same names, so components never branch on theme.
+   - Contrast targets: >=4.5:1 body, >=7:1 small print and clause text. Measure.
+   ============================================================ */
+
+:root {
+  /* ---------- Ink: primary, structural ---------- */
+  --ink-50:  #f2f5fa;
+  --ink-100: #e2e8f2;
+  --ink-200: #c6d1e4;
+  --ink-300: #9fb0cd;
+  --ink-400: #6f85ab;
+  --ink-500: #4a5f87;
+  --ink-600: #35486b;
+  --ink-700: #263451;
+  --ink-800: #182238;
+  --ink-900: #0d1422;
+
+  /* ---------- Brass: accent. Seal / active version / one primary action.
+                Never used for status. ---------- */
+  --brass-50:  #fdf8ec;
+  --brass-100: #f9eecd;
+  --brass-200: #f2dc9c;
+  --brass-300: #e7c163;
+  --brass-400: #d8a43a;
+  --brass-500: #bd8622;
+  --brass-600: #9a681a;
+  --brass-700: #764e18;
+  --brass-800: #533617;
+  --brass-900: #332108;
+
+  /* ---------- Stone: neutral surfaces, borders, text ---------- */
+  --stone-0:   #ffffff;
+  --stone-50:  #fafaf9;
+  --stone-100: #f4f4f2;
+  --stone-200: #e6e6e2;
+  --stone-300: #d1d1cb;
+  --stone-400: #a3a39b;
+  --stone-500: #78786f;
+  --stone-600: #57574f;
+  --stone-700: #3f3f39;
+  --stone-800: #272723;
+  --stone-900: #161613;
+
+  /* ---------- Semantic: verified / caution / withheld / info ---------- */
+  --verified-50:  #eef8f1;
+  --verified-100: #d6eede;
+  --verified-300: #86cfa6;
+  --verified-500: #1f7a4c;
+  --verified-700: #145634;
+
+  --caution-50:  #fdf6e7;
+  --caution-100: #faeac6;
+  --caution-300: #e8bd6a;
+  --caution-500: #a86a0b;
+  --caution-700: #7a4c07;
+
+  --withheld-50:  #fdeeee;
+  --withheld-100: #fad9d6;
+  --withheld-300: #f0a39c;
+  --withheld-500: #b3261e;
+  --withheld-700: #8c1d17;
+
+  --info-50:  #eef3fd;
+  --info-100: #dae4f8;
+  --info-300: #9bb8ec;
+  --info-500: #2a5fbf;
+  --info-700: #1f4591;
+
+  /* ---------- Applied roles: use these in components ---------- */
+  --bg:              var(--stone-50);
+  --bg-raised:       var(--stone-0);
+  --bg-sunken:       var(--stone-100);
+  --bg-inverse:      var(--ink-900);
+
+  --text:            var(--ink-900);
+  --text-muted:      var(--stone-600);
+  --text-small:      var(--ink-700);   /* small print / clause text: >=7:1 */
+  --text-inverse:    var(--stone-100);
+  --text-link:       var(--ink-600);
+
+  --border:          var(--stone-300);
+  --border-strong:   var(--stone-400);
+  --border-subtle:   var(--stone-200);
+
+  --accent:          var(--brass-600);
+  --accent-hover:    var(--brass-700);
+  --accent-active:   var(--brass-800);
+  --accent-bg:       var(--brass-50);
+  --accent-border:   var(--brass-300);
+
+  --action:          var(--ink-700);
+  --action-hover:    var(--ink-800);
+  --action-active:   var(--ink-900);
+  --action-text:     var(--stone-0);
+  --action-disabled-bg:   var(--stone-200);
+  --action-disabled-text: var(--stone-500);
+
+  /* Status roles — the only colours any pill or verdict may use */
+  --st-verified-bg:     var(--verified-50);
+  --st-verified-border: var(--verified-300);
+  --st-verified-text:   var(--verified-700);
+
+  --st-caution-bg:      var(--caution-50);
+  --st-caution-border:  var(--caution-300);
+  --st-caution-text:    var(--caution-700);
+
+  --st-withheld-bg:     var(--withheld-50);
+  --st-withheld-border: var(--withheld-300);
+  --st-withheld-text:   var(--withheld-700);
+
+  --st-info-bg:         var(--info-50);
+  --st-info-border:     var(--info-300);
+  --st-info-text:       var(--info-700);
+
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--info-500);
+
+  /* ---------- Type ---------- */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+               "Helvetica Neue", Arial, sans-serif;
+  /* Machine values: hashes, addresses, circuit IDs, netlist bytes. Always this. */
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+               "Liberation Mono", monospace;
+
+  --fs-12: 0.75rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;      /* body */
+  --fs-18: 1.125rem;
+  --fs-22: 1.375rem;
+  --fs-28: 1.75rem;
+  --fs-36: 2.25rem;
+  --fs-48: 3rem;
+
+  --lh-tight: 1.2;
+  --lh-snug:  1.4;
+  --lh-body:  1.6;
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-semibold: 600;
+  --fw-bold:    700;
+
+  --tracking-mono: 0.01em;
+
+  /* ---------- Spacing: 4px base ---------- */
+  --sp-1: 4px;   --sp-2: 8px;   --sp-3: 12px;  --sp-4: 16px;
+  --sp-5: 20px;  --sp-6: 24px;  --sp-8: 32px;  --sp-10: 40px;
+  --sp-12: 64px; --sp-16: 96px;
+
+  --tap-min: 44px;
+
+  /* ---------- Radius, shadow, layout ---------- */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(13, 20, 34, 0.06);
+  --shadow-md: 0 2px 8px rgba(13, 20, 34, 0.08);
+  --shadow-lg: 0 8px 24px rgba(13, 20, 34, 0.10);
+
+  --measure: 68ch;        /* prose max width */
+  --page-max: 1200px;
+  --grid-row-h: 40px;
+
+  /* ---------- Motion: off by default ---------- */
+  --dur-fast: 120ms;
+  --dur-base: 0ms;        /* deliberately zero; opt in per interaction */
+  --ease: cubic-bezier(0.2, 0, 0.3, 1);
+}
+
+[data-theme="dark"] {
+  --bg:              var(--ink-900);
+  --bg-raised:       var(--ink-800);
+  --bg-sunken:       #080e18;
+  --bg-inverse:      var(--stone-50);
+
+  --text:            var(--stone-100);
+  --text-muted:      var(--ink-300);
+  --text-small:      var(--ink-200);
+  --text-inverse:    var(--ink-900);
+  --text-link:       var(--brass-300);
+
+  --border:          var(--ink-700);
+  --border-strong:   var(--ink-600);
+  --border-subtle:   var(--ink-800);
+
+  --accent:          var(--brass-300);
+  --accent-hover:    var(--brass-200);
+  --accent-active:   var(--brass-100);
+  --accent-bg:       #221a08;
+  --accent-border:   var(--brass-700);
+
+  --action:          var(--ink-100);
+  --action-hover:    var(--stone-0);
+  --action-active:   var(--stone-100);
+  --action-text:     var(--ink-900);
+  --action-disabled-bg:   var(--ink-700);
+  --action-disabled-text: var(--ink-400);
+
+  --st-verified-bg:     #0c2419;
+  --st-verified-border: var(--verified-700);
+  --st-verified-text:   var(--verified-300);
+
+  --st-caution-bg:      #2a1d05;
+  --st-caution-border:  var(--caution-700);
+  --st-caution-text:    var(--caution-300);
+
+  --st-withheld-bg:     #2b0f0d;
+  --st-withheld-border: var(--withheld-700);
+  --st-withheld-text:   var(--withheld-300);
+
+  --st-info-bg:         #0d1b33;
+  --st-info-border:     var(--info-700);
+  --st-info-text:       var(--info-300);
+
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--info-300);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { --dur-base: var(--dur-fast); }
+}
+
+/* ============================================================
+   Minimal primitives. Everything else belongs in component CSS.
+   ============================================================ */
+
+html { color-scheme: light dark; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-16);
+  line-height: var(--lh-body);
+}
+
+:where(a):focus-visible,
+:where(button):focus-visible,
+:where(input):focus-visible,
+:where(select):focus-visible,
+:where([tabindex]):focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-radius: var(--radius-sm);
+}
+
+/* Machine values. Tabular so a reader can compare two hashes character by
+   character — the most functional typographic decision in the product. */
+.mono,
+code, kbd, samp,
+.hash, .addr, .circuit-id, .bytes {
+  font-family: var(--font-mono);
+  font-size: 0.9375em;
+  letter-spacing: var(--tracking-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Status pill. Colour is never the only signal: each carries a text label
+   and an icon shape, so greyscale and colourblind readings stay unambiguous. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.pill--verified { background: var(--st-verified-bg); border-color: var(--st-verified-border); color: var(--st-verified-text); }
+.pill--caution  { background: var(--st-caution-bg);  border-color: var(--st-caution-border);  color: var(--st-caution-text); }
+.pill--withheld { background: var(--st-withheld-bg); border-color: var(--st-withheld-border); color: var(--st-withheld-text); }
+.pill--info     { background: var(--st-info-bg);     border-color: var(--st-info-border);     color: var(--st-info-text); }
+
+/* Clause cited as the deciding rule — the brass left rule is the one place
+   the accent carries meaning. */
+.clause--deciding {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-bg);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+.clause--superseded { color: var(--text-muted); text-decoration: line-through dotted; }
+
+/* Clause and legal text: the small print people actually need to read. */
+.legal { font-size: var(--fs-14); color: var(--text-small); line-height: var(--lh-snug); max-width: var(--measure); }
+
+/* A withheld answer must look deliberate, not broken. */
+.withheld {
+  border: 1px solid var(--st-withheld-border);
+  background: var(--st-withheld-bg);
+  color: var(--st-withheld-text);
+  padding: var(--sp-4);
+  border-radius: var(--radius-md);
+}
+
+/* Shown whenever any data on screen came from a fixture rather than chain. */
+.snapshot-banner {
+  border: 1px solid var(--st-caution-border);
+  background: var(--st-caution-bg);
+  color: var(--st-caution-text);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius-md);
+  font-size: var(--fs-14);
+  font-weight: var(--fw-medium);
+}
+
+/* Required adjacent to any example built from a real company's published
+   terms. Never only in the footer. */
+.unaffiliated-notice {
+  border: 1px dashed var(--border-strong);
+  background: var(--bg-sunken);
+  color: var(--text-small);
+  padding: var(--sp-2) var(--sp-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-12);
+}
+
+/* Archive grid: a real table with real headers. */
+.grid { width: 100%; border-collapse: collapse; font-size: var(--fs-14); }
+.grid th {
+  text-align: left;
+  font-weight: var(--fw-semibold);
+  color: var(--text-muted);
+  font-size: var(--fs-12);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: var(--sp-2) var(--sp-3);
+  border-bottom: 1px solid var(--border-strong);
+  background: var(--bg-sunken);
+  position: sticky;
+  top: 0;
+}
+.grid td { padding: var(--sp-2) var(--sp-3); border-bottom: 1px solid var(--border-subtle); height: var(--grid-row-h); }
+.grid tbody tr:hover { background: var(--bg-sunken); }
+.grid td.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Diff rows. */
+.diff--changed .before { color: var(--st-withheld-text); text-decoration: line-through; }
+.diff--changed .after  { color: var(--st-verified-text); font-weight: var(--fw-semibold); }
+.diff--added   { color: var(--st-verified-text); }
+.diff--removed { color: var(--st-withheld-text); }
+
+/* One primary action per screen. */
+.btn {
+  min-height: var(--tap-min);
+  padding: 0 var(--sp-5);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: var(--fw-medium);
+  cursor: pointer;
+  transition: background var(--dur-base) var(--ease);
+}
+.btn--primary { background: var(--action); color: var(--action-text); }
+.btn--primary:hover { background: var(--action-hover); }
+.btn--primary:active { background: var(--action-active); }
+.btn--primary:disabled { background: var(--action-disabled-bg); color: var(--action-disabled-text); cursor: not-allowed; }
+.btn--secondary { background: transparent; color: var(--text); border-color: var(--border-strong); }
+.btn--ghost { background: transparent; color: var(--text-link); }

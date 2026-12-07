@@ -1,0 +1,822 @@
+{
+  "meta": {
+    "source": "snapshot",
+    "chainId": 196,
+    "rpc": "https://rpc.xlayer.tech",
+    "blockNumber": "77599075",
+    "readAt": "2026-12-04T08:07:36.996Z",
+    "registry": "0x46b142dd1e924fab83ecc3c08e4d46e82f005e0e",
+    "factory": "0x1f09DAeFA827f02CBb40967cc91b259763760761",
+    "processor": "0xbdc0449eeec58b4b3ea4cc29bf1d2e232187fbef",
+    "processorImpl": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+    "processorImplBaseline": "0x977f217887E085D298Cb3819cDAD5A0ee35F29B2",
+    "tapeoutFee": "1300000000000000",
+    "note": "Recorded from X Layer (anvil mainnet fork) by scripts/export-snapshot.ts. Marked OFFLINE SNAPSHOT in the UI until the registry is live on mainnet."
+  },
+  "programmes": [
+    {
+      "id": "aurora-rewards",
+      "programmeId": "1",
+      "name": "Aurora Rewards",
+      "processor": "0xbDc0449eeEc58b4B3eA4Cc29BF1D2e232187Fbef",
+      "publisher": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "publisherClaim": {
+        "label": "Aurora Labs (self-asserted)",
+        "url": "https://example.com/aurora/terms",
+        "verified": false
+      },
+      "unaffiliatedIllustration": false,
+      "versions": [
+        {
+          "index": 0,
+          "label": "v1",
+          "circuitId": "1",
+          "netlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+          "liveNetlistHash": "0xdac12071c7e7c5ff1099f5d1b3b60d52d6183acd9b6bb03f3546a1c3658f6eef",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2024-01-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:06:30.000Z",
+          "gateCount": 150,
+          "netlistBytes": 1050,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 2,500 points or more.",
+            "C2": "Silver tier granted at 1,000 points or more.",
+            "C3": "Bronze is the base tier below 1,000 points.",
+            "C4": "Points expire after 30 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Bronze",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Silver",
+              "minPoints": 1000,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 2500,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 30,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C4"
+          },
+          "metadataURI": "ironclad+meta://05282634a4d5ba576cb12d8dc25d85e6d66cb05d36d61464539ad3f0ec35c977?spec=7b2276657273696f6e223a312c226c6162656c223a227631222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a2242726f6e7a65222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a2253696c766572222c226d696e506f696e7473223a313030302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a323530302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a33302c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224334227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420322c35303020706f696e7473206f72206d6f72652e222c224332223a2253696c7665722074696572206772616e74656420617420312c30303020706f696e7473206f72206d6f72652e222c224333223a2242726f6e7a6520697320746865206261736520746965722062656c6f7720312c30303020706f696e74732e222c224334223a22506f696e747320657870697265206166746572203330206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": null,
+          "supersededBy": 1,
+          "specAvailable": true
+        },
+        {
+          "index": 1,
+          "label": "v2",
+          "circuitId": "2",
+          "netlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+          "liveNetlistHash": "0x8cbbfbdda0ffbeee2aa558258fd8b1e523558c9af583514abb415353cf90dac3",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2025-06-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:06:37.000Z",
+          "gateCount": 165,
+          "netlistBytes": 1155,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 2,500 points or more.",
+            "C2": "Silver tier granted at 1,000 points or more.",
+            "C3": "Bronze is the base tier below 1,000 points.",
+            "C5": "Points expire after 24 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Bronze",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Silver",
+              "minPoints": 1000,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 2500,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 24,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C5"
+          },
+          "metadataURI": "ironclad+meta://4b20ededafa2e9a5c465fddb870d38e17baebdc8f6f312917aa5c24d228a1f4f?spec=7b2276657273696f6e223a312c226c6162656c223a227632222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a2242726f6e7a65222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a2253696c766572222c226d696e506f696e7473223a313030302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a323530302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a32342c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224335227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420322c35303020706f696e7473206f72206d6f72652e222c224332223a2253696c7665722074696572206772616e74656420617420312c30303020706f696e7473206f72206d6f72652e222c224333223a2242726f6e7a6520697320746865206261736520746965722062656c6f7720312c30303020706f696e74732e222c224335223a22506f696e747320657870697265206166746572203234206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": [
+            {
+              "field": "expiry.months",
+              "label": "Points expiry",
+              "before": "30 months",
+              "after": "24 months",
+              "kind": "changed",
+              "clauseBefore": "C4",
+              "clauseAfter": "C5"
+            }
+          ],
+          "supersededBy": 2,
+          "specAvailable": true
+        },
+        {
+          "index": 2,
+          "label": "v3",
+          "circuitId": "3",
+          "netlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+          "liveNetlistHash": "0x0efda7461fc87c6926e41319c02ba877c488bbf7d88a01e9b1da6701b83b5c0f",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2026-10-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:06:43.000Z",
+          "gateCount": 163,
+          "netlistBytes": 1141,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 2,500 points or more.",
+            "C2": "Silver tier granted at 1,000 points or more.",
+            "C3": "Bronze is the base tier below 1,000 points.",
+            "C6": "Points expire after 6 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Bronze",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Silver",
+              "minPoints": 1000,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 2500,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 6,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C6"
+          },
+          "metadataURI": "ironclad+meta://224e037ff277863a3a1754711ab511cca7cce72976208f2ba8c1424302bdede1?spec=7b2276657273696f6e223a312c226c6162656c223a227633222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a2242726f6e7a65222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a2253696c766572222c226d696e506f696e7473223a313030302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a323530302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a362c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224336227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420322c35303020706f696e7473206f72206d6f72652e222c224332223a2253696c7665722074696572206772616e74656420617420312c30303020706f696e7473206f72206d6f72652e222c224333223a2242726f6e7a6520697320746865206261736520746965722062656c6f7720312c30303020706f696e74732e222c224336223a22506f696e7473206578706972652061667465722036206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": [
+            {
+              "field": "expiry.months",
+              "label": "Points expiry",
+              "before": "24 months",
+              "after": "6 months",
+              "kind": "changed",
+              "clauseBefore": "C5",
+              "clauseAfter": "C6"
+            }
+          ],
+          "supersededBy": null,
+          "specAvailable": true
+        }
+      ]
+    },
+    {
+      "id": "harbor-points",
+      "programmeId": "2",
+      "name": "Harbor Points",
+      "processor": "0xbDc0449eeEc58b4B3eA4Cc29BF1D2e232187Fbef",
+      "publisher": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "publisherClaim": {
+        "label": "Harbor Co-op (self-asserted)",
+        "url": "https://example.com/harbor/terms",
+        "verified": false
+      },
+      "unaffiliatedIllustration": false,
+      "versions": [
+        {
+          "index": 0,
+          "label": "v1",
+          "circuitId": "4",
+          "netlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+          "liveNetlistHash": "0x3388c9be055f407490f5e99c3ef974776a194f6ba087af4693ce2109a73efe1e",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2025-03-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:06:55.000Z",
+          "gateCount": 178,
+          "netlistBytes": 1246,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 2,000 points or more.",
+            "C2": "Silver tier granted at 500 points or more.",
+            "C3": "Bronze is the base tier below 500 points.",
+            "C4": "Points expire after 12 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Bronze",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Silver",
+              "minPoints": 500,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 2000,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 12,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C4"
+          },
+          "metadataURI": "ironclad+meta://e8141f22241f45509e748d9f56910b6db146b3b0fb532da9809f1b810c1886cc?spec=7b2276657273696f6e223a312c226c6162656c223a227631222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a2242726f6e7a65222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a2253696c766572222c226d696e506f696e7473223a3530302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a323030302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a31322c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224334227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420322c30303020706f696e7473206f72206d6f72652e222c224332223a2253696c7665722074696572206772616e7465642061742035303020706f696e7473206f72206d6f72652e222c224333223a2242726f6e7a6520697320746865206261736520746965722062656c6f772035303020706f696e74732e222c224334223a22506f696e747320657870697265206166746572203132206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": null,
+          "supersededBy": 1,
+          "specAvailable": true
+        },
+        {
+          "index": 1,
+          "label": "v2",
+          "circuitId": "5",
+          "netlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+          "liveNetlistHash": "0x4d3979899741693884c119e0d99584a7f15d14506fb0ed9cc85526a6b19438f5",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2026-02-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:07:02.000Z",
+          "gateCount": 172,
+          "netlistBytes": 1204,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 1,500 points or more.",
+            "C2": "Silver tier granted at 500 points or more.",
+            "C3": "Bronze is the base tier below 500 points.",
+            "C4": "Points expire after 12 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Bronze",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Silver",
+              "minPoints": 500,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 1500,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 12,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C4"
+          },
+          "metadataURI": "ironclad+meta://485b22836ebbcf97788b6f76c8176e89a4e918dad514f61ae5b557ff552645f9?spec=7b2276657273696f6e223a312c226c6162656c223a227632222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a2242726f6e7a65222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a2253696c766572222c226d696e506f696e7473223a3530302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a313530302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a31322c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224334227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420312c35303020706f696e7473206f72206d6f72652e222c224332223a2253696c7665722074696572206772616e7465642061742035303020706f696e7473206f72206d6f72652e222c224333223a2242726f6e7a6520697320746865206261736520746965722062656c6f772035303020706f696e74732e222c224334223a22506f696e747320657870697265206166746572203132206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": [
+            {
+              "field": "tier.2.minPoints",
+              "label": "Gold tier threshold (points)",
+              "before": 2000,
+              "after": 1500,
+              "kind": "changed"
+            }
+          ],
+          "supersededBy": null,
+          "specAvailable": true
+        }
+      ]
+    },
+    {
+      "id": "illustration-stars",
+      "programmeId": "3",
+      "name": "Starbucks Rewards",
+      "processor": "0xbDc0449eeEc58b4B3eA4Cc29BF1D2e232187Fbef",
+      "publisher": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "publisherClaim": {
+        "label": "Unaffiliated illustration",
+        "verified": false
+      },
+      "unaffiliatedIllustration": true,
+      "unaffiliatedNotice": "Unaffiliated illustration. Not affiliated with, endorsed by, or connected to Starbucks. Built from publicly reported programme terms to demonstrate Ironclad; uses no logo, branding, or domain.",
+      "versions": [
+        {
+          "index": 0,
+          "label": "v1",
+          "circuitId": "6",
+          "netlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+          "liveNetlistHash": "0xd39619812b7f1319d8e073aa0c55362f972d06107ce1deb13fb94ad3fec798a7",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2024-01-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:07:16.000Z",
+          "gateCount": 178,
+          "netlistBytes": 1246,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 4,000 points or more.",
+            "C2": "Green tier granted at 2,000 points or more.",
+            "C3": "Member is the base tier below 2,000 points.",
+            "C4": "Points expire after 12 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Member",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Green",
+              "minPoints": 2000,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 4000,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 12,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C4"
+          },
+          "metadataURI": "ironclad+meta://1aafc9a073108a973d0aa7e4bca6b0a504259fa5b662d5de7f67758b583bd63f?spec=7b2276657273696f6e223a312c226c6162656c223a227631222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a224d656d626572222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a22477265656e222c226d696e506f696e7473223a323030302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a343030302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a31322c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224334227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420342c30303020706f696e7473206f72206d6f72652e222c224332223a22477265656e2074696572206772616e74656420617420322c30303020706f696e7473206f72206d6f72652e222c224333223a224d656d62657220697320746865206261736520746965722062656c6f7720322c30303020706f696e74732e222c224334223a22506f696e747320657870697265206166746572203132206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": null,
+          "supersededBy": 1,
+          "specAvailable": true
+        },
+        {
+          "index": 1,
+          "label": "v2",
+          "circuitId": "7",
+          "netlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+          "liveNetlistHash": "0x060472d838b6f66072e77df24bbcc08c4e7e9eca47c909993356471aff079e6a",
+          "integrity": "UNCHANGED",
+          "effectiveFrom": "2025-05-01T00:00:00.000Z",
+          "publishedAt": "2026-12-04T08:07:22.000Z",
+          "gateCount": 181,
+          "netlistBytes": 1267,
+          "nIn": 16,
+          "nOut": 6,
+          "bitLayout": {
+            "inputs": [
+              {
+                "name": "points",
+                "label": "Points balance",
+                "bits": 10,
+                "unit": 10,
+                "min": 0,
+                "max": 10230
+              },
+              {
+                "name": "monthsSinceActivity",
+                "label": "Months since last qualifying activity",
+                "bits": 5,
+                "unit": 1,
+                "min": 0,
+                "max": 31
+              },
+              {
+                "name": "qualifyingPurchase",
+                "label": "Qualifying purchase in current window",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              }
+            ],
+            "outputs": [
+              {
+                "name": "tier",
+                "label": "Tier",
+                "bits": 2,
+                "unit": 1,
+                "min": 0,
+                "max": 2
+              },
+              {
+                "name": "expired",
+                "label": "Points expired",
+                "bits": 1,
+                "unit": 1,
+                "min": 0,
+                "max": 1
+              },
+              {
+                "name": "clause",
+                "label": "Deciding clause",
+                "bits": 3,
+                "unit": 1,
+                "min": 0,
+                "max": 7
+              }
+            ]
+          },
+          "clauses": {
+            "C1": "Gold tier granted at 4,000 points or more.",
+            "C2": "Green tier granted at 2,000 points or more.",
+            "C3": "Member is the base tier below 2,000 points.",
+            "C5": "Points expire after 6 months without a qualifying purchase."
+          },
+          "tiers": [
+            {
+              "code": 0,
+              "name": "Member",
+              "minPoints": 0,
+              "clause": "C3"
+            },
+            {
+              "code": 1,
+              "name": "Green",
+              "minPoints": 2000,
+              "clause": "C2"
+            },
+            {
+              "code": 2,
+              "name": "Gold",
+              "minPoints": 4000,
+              "clause": "C1"
+            }
+          ],
+          "expiry": {
+            "months": 6,
+            "resetOnQualifyingPurchase": true,
+            "clause": "C5"
+          },
+          "metadataURI": "ironclad+meta://4b3636268a641dc1c7b261449bf9e43d40ef34359126970dc1800932ef9864b7?spec=7b2276657273696f6e223a312c226c6162656c223a227632222c226269744c61796f7574223a7b22696e70757473223a5b7b226e616d65223a22706f696e7473222c226c6162656c223a22506f696e74732062616c616e6365222c2262697473223a31302c22756e6974223a31302c226d696e223a302c226d6178223a31303233307d2c7b226e616d65223a226d6f6e74687353696e63654163746976697479222c226c6162656c223a224d6f6e7468732073696e6365206c617374207175616c696679696e67206163746976697479222c2262697473223a352c22756e6974223a312c226d696e223a302c226d6178223a33317d2c7b226e616d65223a227175616c696679696e675075726368617365222c226c6162656c223a225175616c696679696e6720707572636861736520696e2063757272656e742077696e646f77222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d5d2c226f757470757473223a5b7b226e616d65223a2274696572222c226c6162656c223a2254696572222c2262697473223a322c22756e6974223a312c226d696e223a302c226d6178223a327d2c7b226e616d65223a2265787069726564222c226c6162656c223a22506f696e74732065787069726564222c2262697473223a312c22756e6974223a312c226d696e223a302c226d6178223a317d2c7b226e616d65223a22636c61757365222c226c6162656c223a224465636964696e6720636c61757365222c2262697473223a332c22756e6974223a312c226d696e223a302c226d6178223a377d5d7d2c227469657273223a5b7b22636f6465223a302c226e616d65223a224d656d626572222c226d696e506f696e7473223a302c22636c61757365223a224333227d2c7b22636f6465223a312c226e616d65223a22477265656e222c226d696e506f696e7473223a323030302c22636c61757365223a224332227d2c7b22636f6465223a322c226e616d65223a22476f6c64222c226d696e506f696e7473223a343030302c22636c61757365223a224331227d5d2c22657870697279223a7b226d6f6e746873223a362c2272657365744f6e5175616c696679696e675075726368617365223a747275652c22636c61757365223a224335227d2c22636c6175736573223a7b224331223a22476f6c642074696572206772616e74656420617420342c30303020706f696e7473206f72206d6f72652e222c224332223a22477265656e2074696572206772616e74656420617420322c30303020706f696e7473206f72206d6f72652e222c224333223a224d656d62657220697320746865206261736520746965722062656c6f7720322c30303020706f696e74732e222c224335223a22506f696e7473206578706972652061667465722036206d6f6e74687320776974686f75742061207175616c696679696e672070757263686173652e227d7d",
+          "diffFromPrevious": [
+            {
+              "field": "expiry.months",
+              "label": "Points expiry",
+              "before": "12 months",
+              "after": "6 months",
+              "kind": "changed",
+              "clauseBefore": "C4",
+              "clauseAfter": "C5"
+            }
+          ],
+          "supersededBy": null,
+          "specAvailable": true
+        }
+      ]
+    }
+  ]
+}

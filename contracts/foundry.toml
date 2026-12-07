@@ -1,0 +1,12 @@
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+optimizer = true
+optimizer_runs = 200
+solc = "0.8.28"          # pin exactly — immutability is the product (evm-primer §4)
+
+[rpc_endpoints]
+# forge test --fork-url $XLAYER_RPC_URL  OR  vm.rpcUrl("xlayer") in a test
+xlayer = "${XLAYER_RPC_URL}"
