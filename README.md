@@ -4,7 +4,7 @@
 
 **Consumer promises published as immutable TapeOut circuits on X Layer.**
 
-[Live app](https://your-user.github.io/ironclad/) ·
+[Live app](https://ironclad.magnusmage.com/) ·
 [Submission](SUBMISSION.md) ·
 [Claims &amp; evidence](CLAIMS.md) ·
 [Mainnet runbook](docs/RUNBOOK_MAINNET.md)
